@@ -80,19 +80,7 @@ Start Server:
 
 Bash
 uvicorn app.main:app --reload
-📂 Project Structure
-Plaintext
-auth-server/
-├── app/
-│   ├── core/       # Security configs, JWT handlers, Settings
-│   ├── db/         # Database connection and session management
-│   ├── models/     # SQLAlchemy database models
-│   ├── schemas/    # Pydantic schemas for data validation
-│   ├── services/   # Business logic layer
-│   ├── api/        # API Routes and Dependencies
-│   └── main.py     # Application entry point
-├── alembic/        # Database migrations
-├── tests/          # Pytest suite
-└── docker-compose.yml
+
+
 📝 License
 This project is licensed under the MIT License.
