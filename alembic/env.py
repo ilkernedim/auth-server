@@ -6,11 +6,11 @@ from sqlalchemy.ext.asyncio import async_engine_from_config
 from alembic import context
 from app.core.config import settings
 from app.db.base import Base
-from app.models import User, RefreshToken  # Import models here
+from app.models import User, RefreshToken  
 
 config = context.config
 
-# Overwrite sqlalchemy.url with environment variables
+
 config.set_main_option("sqlalchemy.url", str(settings.SQLALCHEMY_DATABASE_URI))
 
 if config.config_file_name is not None:
