@@ -2,10 +2,10 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-# Install system dependencies
+
 RUN apt-get update && apt-get install -y gcc libpq-dev && rm -rf /var/lib/apt/lists/*
 
-# Install python deps
+
 COPY pyproject.toml poetry.lock* ./
 RUN pip install poetry && \
     poetry config virtualenvs.create false && \
